@@ -1,0 +1,47 @@
+from flask import Flask, render_template, request, redirect, url_for, session
+
+app = Flask(__name__)
+app.secret_key = "supersecretkey"
+
+# Dummy Users (Later you can connect database)
+users = {
+    "student@example.com": {"password": "123456", "role": "Student"},
+    "teacher@example.com": {"password": "123456", "role": "Teacher"},
+    "parent@example.com": {"password": "123456", "role": "Parent"},
+}
+
+@app.route("/")
+def home():
+    return render_template("index.html")
+    
+
+@app.route("/login/<role>", methods=["GET", "POST"])
+def login(role):
+    if request.method == "POST":
+        email = request.form["email"]
+        password = request.form["password"]
+
+        if email in users and users[email]["password"] == password:
+            if users[email]["role"].lower() == role.lower():
+                session["user"] = email
+                session["role"] = role
+                return redirect(url_for("dashboard"))
+        return "Invalid Credentials or Role!"
+
+    return render_template("login.html", role=role)
+
+@app.route("/dashboard")
+def dashboard():
+    if "user" in session:
+        return render_template("dashboard.html",
+                               user=session["user"],
+                               role=session["role"])
+    return redirect(url_for("home"))
+
+@app.route("/logout")
+def logout():
+    session.clear()
+    return redirect(url_for("home"))
+
+if __name__ == "__main__":
+    app.run(debug=True)

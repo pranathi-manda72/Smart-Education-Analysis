@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Platform Features | Smart Education Analysis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #f8f9fc, #eef2ff);
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: white;
+        }
+
+        /* Section Title */
+        .section-title {
+            font-weight: 700;
+        }
+
+        /* Feature Cards */
+        .feature-card {
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+        }
+
+        /* Gradient Highlight Section */
+        .highlight-section {
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            color: white;
+            border-radius: 20px;
+        }
+
+        /* Fade Animation */
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold text-primary" href="/">🎓 Smart Education Analysis</a>
+
+        <div>
+            <a href="/" class="btn btn-link">Home</a>
+            <a href="/about" class="btn btn-link">About</a>
+            <a href="/features" class="btn btn-link fw-bold text-primary">Features</a>
+            <a href="/contact" class="btn btn-link">Contact</a>
+            <a href="/login/student" class="btn btn-primary ms-2">Login</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="py-5 text-center">
+    <div class="container fade-in">
+        <h1 class="section-title">Powerful Features Built with AI</h1>
+        <p class="text-muted fs-5 mt-3">
+            Transform academic monitoring and career readiness evaluation with intelligent analytics.
+        </p>
+    </div>
+</section>
+
+<!-- MAIN FEATURES -->
+<section class="py-4">
+    <div class="container">
+
+        <div class="row g-4 fade-in">
+
+            <div class="col-md-4">
+                <div class="card feature-card shadow p-4 h-100">
+                    <h4>🧠 AI-Based Student Prediction</h4>
+                    <p>
+                        Machine learning models analyze academic records,
+                        attendance, and internal assessments to predict risk levels accurately.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card shadow p-4 h-100">
+                    <h4>📊 Interactive Performance Dashboard</h4>
+                    <p>
+                        Real-time charts and analytics visualize trends,
+                        safe vs at-risk students, and performance comparisons.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card shadow p-4 h-100">
+                    <h4>🎯 Early Risk Detection System</h4>
+                    <p>
+                        Identify struggling students at early stages and
+                        implement data-driven intervention strategies.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="row g-4 mt-3 fade-in">
+
+            <div class="col-md-4">
+                <div class="card feature-card shadow p-4 h-100">
+                    <h4>🚀 Career Readiness Predictor</h4>
+                    <p>
+                        Evaluate job preparedness using CGPA, internships,
+                        certifications, technical skills, and communication metrics.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card shadow p-4 h-100">
+                    <h4>📈 Placement Probability Analysis</h4>
+                    <p>
+                        AI-generated scoring system predicts placement
+                        chances and recommends suitable job roles.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card shadow p-4 h-100">
+                    <h4>💼 Skill Gap Identification</h4>
+                    <p>
+                        Personalized improvement areas and skill development
+                        roadmap for enhanced employability.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- HIGHLIGHT SECTION -->
+<section class="py-5">
+    <div class="container">
+        <div class="highlight-section p-5 text-center shadow-lg fade-in">
+            <h2 class="fw-bold mb-3">Data-Driven Academic & Career Intelligence</h2>
+            <p class="fs-5">
+                Bridging the gap between education and employability
+                through intelligent analytics, predictive modeling, and AI-powered insights.
+            </p>
+            <a href="/login/student" class="btn btn-light btn-lg mt-3">
+                🚀 Get Started Now
+            </a>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
